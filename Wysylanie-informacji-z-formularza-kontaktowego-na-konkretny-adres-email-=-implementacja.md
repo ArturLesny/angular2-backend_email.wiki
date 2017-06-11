@@ -17,6 +17,7 @@ uruchomić terminal (lub cmd pod Windows) wydać polecenia :
 
 Od tego momentu serwer proxy jest w trakcie nasłuchiwania (LISTENING on port 3000).
 
+**nodemailer** współpracuje również z innymi serwerami pocztowymi, wykorzystano serwer gmail jako serwer testowy. 
 
 ### Poniżej opis części 1 „układanki” :
 wystarczy na adres http://localhost:3000/send-mail wysłać zapytanie typu **POST**, aby wiadomość została
